@@ -1,0 +1,15 @@
+﻿  btAlignedAllocator.cpp
+  btConvexHull.cpp
+  btConvexHullComputer.cpp
+  btGeometryUtil.cpp
+  btPolarDecomposition.cpp
+  btQuickprof.cpp
+  btSerializer.cpp
+  btVector3.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btVector3.cpp(179,42): warning C4267: '=': 'size_t' から 'long' に変換しました。データが失われているかもしれません。
+C:\my\01_project\02_GameProject\Sky_Dash\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btVector3.cpp(184,14): warning C4267: '-=': 'size_t' から 'unsigned long' に変換しました。データが失われているかもしれません。
+C:\my\01_project\02_GameProject\Sky_Dash\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btVector3.cpp(427,38): warning C4267: '=': 'size_t' から 'long' に変換しました。データが失われているかもしれません。
+C:\my\01_project\02_GameProject\Sky_Dash\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btVector3.cpp(564,42): warning C4267: '=': 'size_t' から 'long' に変換しました。データが失われているかもしれません。
+C:\my\01_project\02_GameProject\Sky_Dash\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btVector3.cpp(569,14): warning C4267: '-=': 'size_t' から 'unsigned long' に変換しました。データが失われているかもしれません。
+C:\my\01_project\02_GameProject\Sky_Dash\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btVector3.cpp(815,38): warning C4267: '=': 'size_t' から 'long' に変換しました。データが失われているかもしれません。
+  LinearMath.vcxproj -> C:\my\01_project\02_GameProject\Sky_Dash\exlib\x64\Release\LinearMath_Release.lib
