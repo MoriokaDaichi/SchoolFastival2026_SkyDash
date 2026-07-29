@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="system">
+      <UniqueIdentifier>{22dd8095-74f9-46df-81a1-36675a040b1f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="system\system.cpp">
+      <Filter>system</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="BackGround.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="GameCamera.cpp" />
+    <ClCompile Include="ScoreManager.cpp" />
+    <ClCompile Include="TimeManager.cpp" />
+    <ClCompile Include="Coin.cpp" />
+    <ClCompile Include="Star.cpp" />
+    <ClCompile Include="GameClear.cpp" />
+    <ClCompile Include="MovingFloor.cpp" />
+    <ClCompile Include="Heart.cpp" />
+    <ClCompile Include="Block.cpp" />
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="EnemyCat.cpp" />
+    <ClCompile Include="EnemyLizard.cpp" />
+    <ClCompile Include="GameOver.cpp" />
+    <ClCompile Include="Title.cpp" />
+    <ClCompile Include="EffectManager.cpp" />
+    <ClCompile Include="HpManager.cpp" />
+    <ClCompile Include="BreakableBlock.cpp" />
+    <ClCompile Include="ItemBlock.cpp" />
+    <ClCompile Include="ComboManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="system\system.h">
+      <Filter>system</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="BackGround.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="GameCamera.h" />
+    <ClInclude Include="ScoreManager.h" />
+    <ClInclude Include="TimeManager.h" />
+    <ClInclude Include="Coin.h" />
+    <ClInclude Include="Star.h" />
+    <ClInclude Include="GameClear.h" />
+    <ClInclude Include="MovingFloor.h" />
+    <ClInclude Include="Heart.h" />
+    <ClInclude Include="Block.h" />
+    <ClInclude Include="Enemy.h" />
+    <ClInclude Include="EnemyCat.h" />
+    <ClInclude Include="EnemyLizard.h" />
+    <ClInclude Include="GameOver.h" />
+    <ClInclude Include="Title.h" />
+    <ClInclude Include="EffectManager.h" />
+    <ClInclude Include="HpManager.h" />
+    <ClInclude Include="BreakableBlock.h" />
+    <ClInclude Include="ItemBlock.h" />
+    <ClInclude Include="ComboManager.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+</Project>
