@@ -1,0 +1,53 @@
+﻿  Block.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\Block.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  BreakableBlock.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\BreakableBlock.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  Coin.cpp
+  Enemy.cpp
+  EnemyCat.cpp
+  EnemyLizard.cpp
+  Game.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\Game.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+C:\my\01_project\02_GameProject\Sky_Dash\Game\Game.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/Game.cpp' をコンパイルしています)
+  
+C:\my\01_project\02_GameProject\Sky_Dash\Game\ItemBlock.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/Game.cpp' をコンパイルしています)
+  
+C:\my\01_project\02_GameProject\Sky_Dash\Game\HpManager.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/Game.cpp' をコンパイルしています)
+  
+C:\my\01_project\02_GameProject\Sky_Dash\Game\Game.cpp(77,25): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/Game.cpp' をコンパイルしています)
+  
+  GameCamera.cpp
+  GameOver.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\Game.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/GameOver.cpp' をコンパイルしています)
+  
+  Heart.cpp
+  HpManager.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\HpManager.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+C:\my\01_project\02_GameProject\Sky_Dash\Game\HpManager.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/HpManager.cpp' をコンパイルしています)
+  
+  ItemBlock.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\ItemBlock.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+C:\my\01_project\02_GameProject\Sky_Dash\Game\ItemBlock.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/ItemBlock.cpp' をコンパイルしています)
+  
+  MovingFloor.cpp
+  Player.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\Game.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/Player.cpp' をコンパイルしています)
+  
+  Star.cpp
+C:\my\01_project\02_GameProject\Sky_Dash\Game\Game.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル '/Star.cpp' をコンパイルしています)
+  
+  TimeManager.cpp
+  コード生成しています。
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 11980 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  コード生成が終了しました。
+  Game.vcxproj -> C:\my\01_project\02_GameProject\Sky_Dash\Game\x64\Release\Game.exe
